@@ -57,11 +57,13 @@ A critical business-logic component that acts as the nervous system connecting t
 2. **Setup the Middleware:**
    ```bash
    pip install pyserial firebase-admin
+   ```
 3. **Configure the Bridge:**
-   Update the TARGET_PORT in bridge.py to match your Master Node's serial port. Place your Firebase Admin SDK private key JSON in the project root directory.
+   Update `TARGET_PORT` in `bridge.py` to match your Master Node's serial port. Place your Firebase Admin SDK private key JSON in the project root directory.
 4. **Run the Gateway:**
-   **Bash**
+   ```bash
    python bridge.py
-   **Successful connection will output: --- Bridge Connected to ESP32 ---**
+   ```
+   Successful connection will output: `--- Bridge Connected to ESP32 ---`
 
 Building robust, commercial-ready software architectures from the silicon up.
